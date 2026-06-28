@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html>
+<head>
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+x-dc{display:block}
+[data-reelcard]{cursor:pointer;transition:transform .16s ease}[data-reelcard]:hover{transform:translate(-2px,-3px)}
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #FFFDF5; }
+  ::selection { background: #FFD63B; color: #101014; }
+  a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid #3B82F6; outline-offset: 3px; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .kal-plus { transform: rotate(45deg); }
+  @keyframes kbob { 0%,100% { transform: translateY(0) rotate(var(--r,0deg)); } 50% { transform: translateY(-8px) rotate(var(--r,0deg)); } }
+  @media (max-width: 680px) {
+    #kal-navlinks { display: none !important; }
+  }
+</style>
+</helmet>
+<div style="font-family:'Hanken Grotesk',system-ui,sans-serif;color:#101014;background:#FFFDF5;overflow-x:hidden;min-height:100vh">
+
+  <!-- ============================ NAV ============================ -->
+  <nav id="kal-nav" style="position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(18px,5vw,56px);background:#FFFDF5;border-bottom:3px solid #101014;transition:box-shadow .35s ease">
+    <a href="#top" style="display:flex;align-items:center;gap:11px;text-decoration:none">
+      <span style="display:flex;align-items:center;justify-content:center;width:38px;height:38px;background:#FFD63B;border:3px solid #101014;border-radius:9px;box-shadow:3px 3px 0 #101014"><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:23px;line-height:1;color:#101014">K</span></span>
+      <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:21px;letter-spacing:-.03em;color:#101014">KALYTIC</span>
+    </a>
+    <div id="kal-navlinks" style="display:flex;align-items:center;gap:clamp(16px,2.4vw,30px)">
+      <a href="#work" style="font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:700;color:#101014;text-decoration:none">Work</a>
+      <a href="#packages" style="font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:700;color:#101014;text-decoration:none">Plans</a>
+      <a href="#how" style="font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:700;color:#101014;text-decoration:none">Process</a>
+      <a href="#faq" style="font-family:'Hanken Grotesk',sans-serif;font-size:14px;font-weight:700;color:#101014;text-decoration:none">FAQ</a>
+    </div>
+    <!-- Contact us → opens the contact form popup (wired in the logic class) -->
+    <a href="#book" style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13.5px;letter-spacing:.01em;color:#101014;background:#FFD63B;text-decoration:none;padding:11px 18px;border:3px solid #101014;border-radius:9px;box-shadow:3px 3px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:4px 4px 0 #101014" style-active="transform:translate(3px,3px);box-shadow:0 0 0 #101014">Contact us</a>
+  </nav>
+
+  <!-- ============================ HERO ============================ -->
+  <header id="top" style="position:relative;padding:clamp(116px,16vh,168px) clamp(18px,5vw,56px) clamp(56px,9vh,96px);background-image:radial-gradient(#101014 1.4px,transparent 1.4px);background-size:20px 20px">
+    <div id="kal-hero" style="max-width:1200px;margin:0 auto;display:grid;gap:clamp(40px,5vw,72px);grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:center">
+
+      <div>
+        <span style="display:inline-flex;align-items:center;gap:8px;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#101014;background:#2BC4B4;border:3px solid #101014;border-radius:30px;padding:7px 15px;box-shadow:3px 3px 0 #101014">AI-native video studio</span>
+        <h1 style="margin:26px 0 0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(44px,7.6vw,82px);line-height:.92;letter-spacing:-.05em;color:#101014">ADS WORTH<br><span style="display:inline-block;background:#FFD63B;border:3px solid #101014;border-radius:12px;padding:2px 16px 6px;box-shadow:6px 6px 0 var(--kal-accent,#FF4FA3);transform:rotate(-1.5deg);margin-top:14px">WATCHING.</span></h1>
+        <p style="margin:34px 0 0;max-width:44ch;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:clamp(16px,1.5vw,18px);line-height:1.6;color:#3a3a42">Scroll-stopping ad creative for growing brands — studio quality, done for you, every month. You send the brief. We make the work. Faceless, no shoots, no crew.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:38px">
+          <!-- Contact us → opens the contact form popup (wired in the logic class) -->
+          <a href="#book" style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:16px;color:#101014;background:#FFD63B;text-decoration:none;padding:16px 28px;border:3px solid #101014;border-radius:11px;box-shadow:5px 5px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:6px 6px 0 #101014" style-active="transform:translate(4px,4px);box-shadow:0 0 0 #101014">Contact us</a>
+          <a href="#work" style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:16px;color:#101014;background:#FFFDF5;text-decoration:none;padding:16px 28px;border:3px solid #101014;border-radius:11px;box-shadow:5px 5px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:6px 6px 0 #101014" style-active="transform:translate(4px,4px);box-shadow:0 0 0 #101014">See the work</a>
+        </div>
+      </div>
+
+      <!-- HERO VISUAL -->
+      <div style="position:relative;display:flex;justify-content:center;min-height:420px">
+        <div data-parallax="0.025" style="position:relative;width:min(300px,76vw);aspect-ratio:9/16;background:#3B82F6;border:3px solid #101014;border-radius:20px;box-shadow:10px 10px 0 #101014;transform:rotate(-3deg);overflow:hidden">
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;top:14px;left:14px;display:flex;align-items:center;gap:7px;background:#101014;border-radius:30px;padding:6px 12px"><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:13px;color:#FFD63B">K</span><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:12px;color:#fff">@kalytic</span></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:74px;height:74px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:4px 4px 0 #101014"><div style="width:0;height:0;border-left:20px solid #101014;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px"></div></div></div>
+          <div style="position:absolute;left:16px;right:16px;bottom:18px"><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:27px;line-height:.92;letter-spacing:-.02em;color:#fff;text-shadow:2px 2px 0 #101014">Stop the<br>scroll.</span></div>
+        </div>
+        <!-- stickers -->
+        <div data-sticker data-float style="--r:-10deg;animation:kbob 5s ease-in-out infinite;position:absolute;top:8px;right:6%;width:58px;height:58px"><svg viewBox="0 0 100 100" width="58" height="58"><path d="M50 2C54 34 66 46 98 50C66 54 54 66 50 98C46 66 34 54 2 50C34 46 46 34 50 2Z" fill="#FFD63B" stroke="#101014" stroke-width="5" stroke-linejoin="round"/></svg></div>
+        <div data-sticker data-float style="--r:8deg;animation:kbob 5.8s ease-in-out infinite;position:absolute;bottom:18px;left:4%;width:50px;height:50px"><svg viewBox="0 0 100 100" width="50" height="50"><path d="M58 4 L22 56 L46 56 L40 96 L82 40 L56 40 L66 4 Z" fill="#FF4FA3" stroke="#101014" stroke-width="5" stroke-linejoin="round"/></svg></div>
+        <div data-sticker style="position:absolute;top:46%;right:1%;width:60px;height:24px"><svg viewBox="0 0 120 40" width="60" height="20"><path d="M6 24 Q22 2 38 22 T70 22 T102 22" fill="none" stroke="#2BC4B4" stroke-width="9" stroke-linecap="round"/></svg></div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============================ WHAT WE DO ============================ -->
+  <section style="padding:clamp(60px,9vh,104px) clamp(18px,5vw,56px);border-top:3px solid #101014">
+    <div style="max-width:1200px;margin:0 auto">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:44px">
+        <span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#101014;background:#FF4FA3;color:#fff;border:3px solid #101014;border-radius:30px;padding:7px 15px;box-shadow:3px 3px 0 #101014">What we do</span>
+        <span style="flex:1;height:3px;background:#101014"></span>
+      </div>
+      <div style="display:grid;gap:clamp(18px,2.4vw,28px);grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+
+        <div style="background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:30px 28px 34px;box-shadow:6px 6px 0 #101014;transition:transform .16s ease,box-shadow .16s ease" style-hover="transform:translate(-2px,-2px);box-shadow:9px 9px 0 #101014">
+          <span style="display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#FFD63B;border:3px solid #101014;border-radius:12px;font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;box-shadow:3px 3px 0 #101014">01</span>
+          <h3 style="margin:22px 0 11px;font-family:'Archivo',sans-serif;font-weight:800;font-size:23px;letter-spacing:-.02em;color:#101014">Studio-quality creative</h3>
+          <p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">Concept, script, edit and sound — built to stop the scroll and earn the watch.</p>
+        </div>
+
+        <div style="background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:30px 28px 34px;box-shadow:6px 6px 0 #101014;transition:transform .16s ease,box-shadow .16s ease" style-hover="transform:translate(-2px,-2px);box-shadow:9px 9px 0 #101014">
+          <span style="display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#2BC4B4;border:3px solid #101014;border-radius:12px;font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;box-shadow:3px 3px 0 #101014">02</span>
+          <h3 style="margin:22px 0 11px;font-family:'Archivo',sans-serif;font-weight:800;font-size:23px;letter-spacing:-.02em;color:#101014">Done for you, monthly</h3>
+          <p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">A steady stream of fresh ads on a flat retainer. Faceless — no shoots, no crew, no calendar.</p>
+        </div>
+
+        <div style="background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:30px 28px 34px;box-shadow:6px 6px 0 #101014;transition:transform .16s ease,box-shadow .16s ease" style-hover="transform:translate(-2px,-2px);box-shadow:9px 9px 0 #101014">
+          <span style="display:flex;align-items:center;justify-content:center;width:54px;height:54px;background:#3B82F6;border:3px solid #101014;border-radius:12px;font-family:'Archivo',sans-serif;font-weight:900;font-size:22px;color:#fff;box-shadow:3px 3px 0 #101014">03</span>
+          <h3 style="margin:22px 0 11px;font-family:'Archivo',sans-serif;font-weight:800;font-size:23px;letter-spacing:-.02em;color:#101014">Fast</h3>
+          <p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">First cuts in days, not weeks. Test more, learn faster, keep the feed moving.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ THE WORK ============================ -->
+  <section id="work" style="padding:clamp(60px,9vh,104px) clamp(18px,5vw,56px);border-top:3px solid #101014;background:#101014;background-image:radial-gradient(rgba(255,255,255,.07) 1.4px,transparent 1.4px);background-size:20px 20px">
+    <div style="max-width:1200px;margin:0 auto">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:42px">
+        <div>
+          <span style="display:inline-flex;align-items:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#101014;background:#FFD63B;border:3px solid #101014;border-radius:30px;padding:7px 15px;box-shadow:3px 3px 0 #FF4FA3">The work</span>
+          <h2 style="margin:20px 0 0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(34px,5.5vw,60px);line-height:.95;letter-spacing:-.03em;color:#FFFDF5">Made to be watched.</h2>
+        </div>
+        <span style="font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:13px;color:#8b8b94">9:16 · sound on</span>
+      </div>
+
+      <div style="display:grid;gap:clamp(14px,1.8vw,22px);grid-template-columns:repeat(auto-fill,minmax(190px,1fr))">
+
+        <!-- REEL CARD — TODO swap: uncomment <video>, drop assets/reels/reel-1.mp4 + poster reel-1.jpg
+        <video src="assets/reels/reel-1.mp4" poster="assets/reels/reel-1.jpg" muted loop playsinline autoplay style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video> -->
+        <article data-reelcard style="position:relative;aspect-ratio:9/16;background:#FF4FA3;border:3px solid #FFFDF5;border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 rgba(255,253,245,.18);transition:transform .16s ease"><video class="kal-reel" src="assets/reels/reel-skincare.mp4?v=1782666093" poster="assets/reels/reel-skincare.jpg?v=1782666093" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(16,16,20,.07) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:54px;height:54px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:15px solid #101014;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px"></div></div></div>
+          <div style="position:absolute;left:13px;right:13px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between"><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13px;color:#fff;text-shadow:1px 1px 0 #101014">Skincare</span><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:12px;color:#fff">01</span></div>
+        </article>
+
+        <article data-reelcard style="position:relative;aspect-ratio:9/16;background:#FFD63B;border:3px solid #FFFDF5;border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 rgba(255,253,245,.18);transition:transform .16s ease"><video class="kal-reel" src="assets/reels/reel-food.mp4?v=1782666179" poster="assets/reels/reel-food.jpg?v=1782666179" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(16,16,20,.07) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:54px;height:54px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:15px solid #101014;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px"></div></div></div>
+          <div style="position:absolute;left:13px;right:13px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between"><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13px;color:#101014">DTC food</span><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:12px;color:#101014">02</span></div>
+        </article>
+
+        <article data-reelcard style="position:relative;aspect-ratio:9/16;background:#2BC4B4;border:3px solid #FFFDF5;border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 rgba(255,253,245,.18);transition:transform .16s ease"><video class="kal-reel" src="assets/reels/reel-fitness.mp4?v=1782667568" poster="assets/reels/reel-fitness.jpg?v=1782667744" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(16,16,20,.07) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:54px;height:54px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:15px solid #101014;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px"></div></div></div>
+          <div style="position:absolute;left:13px;right:13px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between"><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13px;color:#101014">Fitness app</span><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:12px;color:#101014">03</span></div>
+        </article>
+
+        <article data-reelcard style="position:relative;aspect-ratio:9/16;background:#3B82F6;border:3px solid #FFFDF5;border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 rgba(255,253,245,.18);transition:transform .16s ease"><video class="kal-reel" src="assets/reels/reel-fashion.mp4?v=1782666391" poster="assets/reels/reel-fashion.jpg?v=1782666391" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:54px;height:54px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:15px solid #101014;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px"></div></div></div>
+          <div style="position:absolute;left:13px;right:13px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between"><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13px;color:#fff;text-shadow:1px 1px 0 #101014">Fashion</span><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:12px;color:#fff">04</span></div>
+        </article>
+
+        <article data-reelcard style="position:relative;aspect-ratio:9/16;background:#FFD63B;border:3px solid #FFFDF5;border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 rgba(255,253,245,.18);transition:transform .16s ease"><video class="kal-reel" src="assets/reels/reel-saas.mp4?v=1782671960" poster="assets/reels/reel-saas.jpg?v=1782671961" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(16,16,20,.07) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:54px;height:54px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:15px solid #101014;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px"></div></div></div>
+          <div style="position:absolute;left:13px;right:13px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between"><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13px;color:#101014">SaaS</span><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:12px;color:#101014">05</span></div>
+        </article>
+
+        <article data-reelcard style="position:relative;aspect-ratio:9/16;background:#FF4FA3;border:3px solid #FFFDF5;border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 rgba(255,253,245,.18);transition:transform .16s ease"><video class="kal-reel" src="assets/reels/reel-restaurant.mp4?v=1782666628" poster="assets/reels/reel-restaurant.jpg?v=1782666628" muted loop playsinline autoplay preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></video>
+          <div style="position:absolute;inset:0;background-image:repeating-linear-gradient(135deg,rgba(16,16,20,.07) 0 14px,transparent 14px 28px)"></div>
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center"><div style="width:54px;height:54px;background:#FFFDF5;border:3px solid #101014;border-radius:50%;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-left:15px solid #101014;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px"></div></div></div>
+          <div style="position:absolute;left:13px;right:13px;bottom:13px;display:flex;align-items:flex-end;justify-content:space-between"><span style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:13px;color:#fff;text-shadow:1px 1px 0 #101014">Restaurant</span><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:12px;color:#fff">06</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ PACKAGES ============================ -->
+  <section id="packages" style="padding:clamp(60px,9vh,104px) clamp(18px,5vw,56px);border-top:3px solid #101014">
+    <div style="max-width:1200px;margin:0 auto">
+      <div style="margin-bottom:46px">
+        <span style="display:inline-flex;align-items:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:#3B82F6;border:3px solid #101014;border-radius:30px;padding:7px 15px;box-shadow:3px 3px 0 #101014">Packages</span>
+        <h2 style="margin:20px 0 0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(34px,5.5vw,60px);line-height:.95;letter-spacing:-.03em;color:#101014">Pick a pace.</h2>
+      </div>
+
+      <div style="display:grid;gap:clamp(18px,2vw,26px);grid-template-columns:repeat(auto-fit,minmax(270px,1fr));align-items:start">
+
+        <!-- STARTER -->
+        <div style="display:flex;flex-direction:column;background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:32px 28px;box-shadow:6px 6px 0 #101014">
+          <h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#101014">Starter</h3>
+          <p style="margin:18px 0 0;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:14px;line-height:1.45;color:#8b8b94">Flat monthly retainer.<br>Pricing shared on our first message.</p>
+          <span style="display:inline-flex;align-self:flex-start;margin-top:16px;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#101014;background:#2BC4B4;border:3px solid #101014;border-radius:30px;padding:6px 13px">5 reels / month</span>
+          <div style="height:3px;background:#101014;margin:24px 0"></div>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;flex:1">
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>5 finished ads, 9:16</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>1 round of revisions</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>Hooks + captions</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>5-day turnaround</li>
+          </ul>
+          <a href="#book" style="margin-top:26px;text-align:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:15px;color:#101014;background:#FFFDF5;text-decoration:none;padding:14px;border:3px solid #101014;border-radius:11px;box-shadow:4px 4px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:5px 5px 0 #101014" style-active="transform:translate(3px,3px);box-shadow:0 0 0 #101014">Contact us</a>
+        </div>
+
+        <!-- STUDIO — highlighted -->
+        <div style="display:flex;flex-direction:column;position:relative;background:#FFD63B;border:3px solid #101014;border-radius:18px;padding:32px 28px;box-shadow:9px 9px 0 var(--kal-accent,#FF4FA3);transform:translateY(-6px)">
+          <span style="position:absolute;top:-15px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#101014;border:3px solid #101014;border-radius:30px;padding:6px 16px">★ Most popular</span>
+          <h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#101014">Studio</h3>
+          <p style="margin:18px 0 0;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:14px;line-height:1.45;color:#6b5f24">Flat monthly retainer.<br>Pricing shared on our first message.</p>
+          <span style="display:inline-flex;align-self:flex-start;margin-top:16px;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#101014;border:3px solid #101014;border-radius:30px;padding:6px 13px">10 reels / month</span>
+          <div style="height:3px;background:#101014;margin:24px 0"></div>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;flex:1">
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:600;color:#101014"><span style="color:#FF4FA3;font-weight:900">✦</span>10 finished ads, 9:16 + 1:1</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:600;color:#101014"><span style="color:#FF4FA3;font-weight:900">✦</span>2 rounds of revisions</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:600;color:#101014"><span style="color:#FF4FA3;font-weight:900">✦</span>Hook variants for testing</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:600;color:#101014"><span style="color:#FF4FA3;font-weight:900">✦</span>3-day turnaround</li>
+          </ul>
+          <a href="#book" style="margin-top:26px;text-align:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:15px;color:#FFD63B;background:#101014;text-decoration:none;padding:14px;border:3px solid #101014;border-radius:11px;box-shadow:4px 4px 0 #FF4FA3;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:5px 5px 0 #FF4FA3" style-active="transform:translate(3px,3px);box-shadow:0 0 0 #FF4FA3">Contact us</a>
+        </div>
+
+        <!-- SCALE -->
+        <div style="display:flex;flex-direction:column;background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:32px 28px;box-shadow:6px 6px 0 #101014">
+          <h3 style="margin:0;font-family:'Archivo',sans-serif;font-weight:900;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#101014">Scale</h3>
+          <p style="margin:18px 0 0;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:14px;line-height:1.45;color:#8b8b94">Flat monthly retainer.<br>Pricing shared on our first message.</p>
+          <span style="display:inline-flex;align-self:flex-start;margin-top:16px;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#3B82F6;border:3px solid #101014;border-radius:30px;padding:6px 13px">15 reels / month</span>
+          <div style="height:3px;background:#101014;margin:24px 0"></div>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;flex:1">
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>15 finished ads, all ratios</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>Unlimited revisions</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>Dedicated creative lead</li>
+            <li style="display:flex;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:15px;font-weight:500;color:#3a3a42"><span style="color:#FF4FA3;font-weight:900">✦</span>48-hour turnaround</li>
+          </ul>
+          <a href="#book" style="margin-top:26px;text-align:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:15px;color:#101014;background:#FFFDF5;text-decoration:none;padding:14px;border:3px solid #101014;border-radius:11px;box-shadow:4px 4px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:5px 5px 0 #101014" style-active="transform:translate(3px,3px);box-shadow:0 0 0 #101014">Contact us</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ HOW IT WORKS ============================ -->
+  <section id="how" style="padding:clamp(60px,9vh,104px) clamp(18px,5vw,56px);border-top:3px solid #101014;background:#2BC4B4;background-image:radial-gradient(rgba(16,16,20,.09) 1.4px,transparent 1.4px);background-size:20px 20px">
+    <div style="max-width:1200px;margin:0 auto">
+      <div style="margin-bottom:46px">
+        <span style="display:inline-flex;align-items:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#101014;background:#FFFDF5;border:3px solid #101014;border-radius:30px;padding:7px 15px;box-shadow:3px 3px 0 #101014">How it works</span>
+        <h2 style="margin:20px 0 0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(34px,5.5vw,60px);line-height:.95;letter-spacing:-.03em;color:#101014">Three steps. That's it.</h2>
+      </div>
+      <div style="display:grid;gap:clamp(18px,2.4vw,28px);grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">
+
+        <div style="background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:30px 28px 34px;box-shadow:6px 6px 0 #101014">
+          <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(48px,6vw,68px);line-height:1;letter-spacing:-.04em;color:#FF4FA3;-webkit-text-stroke:2px #101014">01</span>
+          <h3 style="margin:14px 0 10px;font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em;color:#101014">Send a brief</h3>
+          <p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">A short form, your product links and any footage. Five minutes is plenty.</p>
+        </div>
+
+        <div style="background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:30px 28px 34px;box-shadow:6px 6px 0 #101014">
+          <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(48px,6vw,68px);line-height:1;letter-spacing:-.04em;color:#3B82F6;-webkit-text-stroke:2px #101014">02</span>
+          <h3 style="margin:14px 0 10px;font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em;color:#101014">We produce</h3>
+          <p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">We script, generate, edit and sound-design. First cuts land in days.</p>
+        </div>
+
+        <div style="background:#FFFDF5;border:3px solid #101014;border-radius:18px;padding:30px 28px 34px;box-shadow:6px 6px 0 #101014">
+          <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(48px,6vw,68px);line-height:1;letter-spacing:-.04em;color:#FFD63B;-webkit-text-stroke:2px #101014">03</span>
+          <h3 style="margin:14px 0 10px;font-family:'Archivo',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em;color:#101014">You post</h3>
+          <p style="margin:0;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">Approve, download, publish. Then we do it again next month.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FAQ ============================ -->
+  <section id="faq" style="padding:clamp(60px,9vh,104px) clamp(18px,5vw,56px);border-top:3px solid #101014">
+    <div style="max-width:860px;margin:0 auto">
+      <div style="margin-bottom:38px">
+        <span style="display:inline-flex;align-items:center;font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:#FF4FA3;border:3px solid #101014;border-radius:30px;padding:7px 15px;box-shadow:3px 3px 0 #101014">Questions</span>
+        <h2 style="margin:20px 0 0;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(34px,5.5vw,60px);line-height:.95;letter-spacing:-.03em;color:#101014">Good to know.</h2>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+
+        <details style="background:#FFFDF5;border:3px solid #101014;border-radius:14px;box-shadow:5px 5px 0 #101014;overflow:hidden">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:18px;padding:21px 22px;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(16px,2vw,19px);letter-spacing:-.01em;color:#101014">What's the turnaround?<span class="kal-plus" style="flex:none;font-family:'Archivo',sans-serif;color:#FF4FA3;font-size:26px;line-height:1;transition:transform .3s ease">+</span></summary>
+          <p style="margin:0;padding:0 22px 22px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">First cuts in 2–5 days depending on your plan. Revisions come back within 48 hours.</p>
+        </details>
+
+        <details style="background:#FFFDF5;border:3px solid #101014;border-radius:14px;box-shadow:5px 5px 0 #101014;overflow:hidden">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:18px;padding:21px 22px;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(16px,2vw,19px);letter-spacing:-.01em;color:#101014">How do revisions work?<span class="kal-plus" style="flex:none;font-family:'Archivo',sans-serif;color:#FF4FA3;font-size:26px;line-height:1;transition:transform .3s ease">+</span></summary>
+          <p style="margin:0;padding:0 22px 22px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">Leave notes directly on the cut. Starter includes one round, Studio two, Scale unlimited. Most ads are signed off after one.</p>
+        </details>
+
+        <details style="background:#FFFDF5;border:3px solid #101014;border-radius:14px;box-shadow:5px 5px 0 #101014;overflow:hidden">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:18px;padding:21px 22px;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(16px,2vw,19px);letter-spacing:-.01em;color:#101014">What do I need to provide?<span class="kal-plus" style="flex:none;font-family:'Archivo',sans-serif;color:#FF4FA3;font-size:26px;line-height:1;transition:transform .3s ease">+</span></summary>
+          <p style="margin:0;padding:0 22px 22px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">Your product, brand basics and any existing footage or photos. No shoot, no script, no on-camera talent — the work is faceless by design.</p>
+        </details>
+
+        <details style="background:#FFFDF5;border:3px solid #101014;border-radius:14px;box-shadow:5px 5px 0 #101014;overflow:hidden">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:18px;padding:21px 22px;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(16px,2vw,19px);letter-spacing:-.01em;color:#101014">Is there a contract?<span class="kal-plus" style="flex:none;font-family:'Archivo',sans-serif;color:#FF4FA3;font-size:26px;line-height:1;transition:transform .3s ease">+</span></summary>
+          <p style="margin:0;padding:0 22px 22px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">Month to month. No lock-in — pause or cancel anytime before your next cycle.</p>
+        </details>
+
+        <details style="background:#FFFDF5;border:3px solid #101014;border-radius:14px;box-shadow:5px 5px 0 #101014;overflow:hidden">
+          <summary style="display:flex;align-items:center;justify-content:space-between;gap:18px;padding:21px 22px;font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(16px,2vw,19px);letter-spacing:-.01em;color:#101014">Who owns the videos?<span class="kal-plus" style="flex:none;font-family:'Archivo',sans-serif;color:#FF4FA3;font-size:26px;line-height:1;transition:transform .3s ease">+</span></summary>
+          <p style="margin:0;padding:0 22px 22px;font-family:'Hanken Grotesk',sans-serif;font-weight:500;font-size:16px;line-height:1.6;color:#3a3a42">You do — full commercial rights to every finished ad, to run wherever you like, for as long as you like.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FOOTER CTA ============================ -->
+  <footer id="book" style="padding:clamp(56px,9vh,96px) clamp(18px,5vw,56px) 40px;border-top:3px solid #101014;background:#101014">
+    <div style="max-width:1200px;margin:0 auto">
+
+      <div style="position:relative;background:#FFD63B;border:3px solid #101014;border-radius:24px;padding:clamp(36px,6vw,72px);box-shadow:10px 10px 0 var(--kal-accent,#FF4FA3);overflow:hidden">
+        <div data-sticker data-float style="--r:12deg;animation:kbob 5.4s ease-in-out infinite;position:absolute;top:24px;right:28px;width:56px;height:56px"><svg viewBox="0 0 100 100" width="56" height="56"><path d="M50 2C54 34 66 46 98 50C66 54 54 66 50 98C46 66 34 54 2 50C34 46 46 34 50 2Z" fill="#FFFDF5" stroke="#101014" stroke-width="5" stroke-linejoin="round"/></svg></div>
+        <h2 style="margin:0;max-width:18ch;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(38px,7vw,78px);line-height:.92;letter-spacing:-.04em;color:#101014">READY WHEN YOU ARE.</h2>
+        <p style="margin:24px 0 0;max-width:46ch;font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:clamp(16px,1.5vw,18px);line-height:1.55;color:#101014">Tell us about your brand. We'll map your first month of creative and you'll see your first cuts within the week.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
+          <!-- Contact us → opens the contact form popup (wired in the logic class) -->
+          <a href="#book" style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:16px;color:#FFD63B;background:#101014;text-decoration:none;padding:16px 28px;border:3px solid #101014;border-radius:11px;box-shadow:5px 5px 0 #FFFDF5;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:6px 6px 0 #FFFDF5" style-active="transform:translate(4px,4px);box-shadow:0 0 0 #FFFDF5">Contact us</a>
+          
+          <a href="https://www.instagram.com/kalytic/" target="_blank" rel="noopener" style="font-family:'Hanken Grotesk',sans-serif;font-weight:800;font-size:16px;color:#101014;background:#FFFDF5;text-decoration:none;padding:16px 28px;border:3px solid #101014;border-radius:11px;box-shadow:5px 5px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:6px 6px 0 #101014" style-active="transform:translate(4px,4px);box-shadow:0 0 0 #101014">Message on Instagram</a>
+        </div>
+        
+        <a href="mailto:infokalytic@gmail.com" style="display:inline-block;margin-top:22px;font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:15px;color:#101014;text-decoration:none;border-bottom:3px solid #101014;padding-bottom:1px">infokalytic@gmail.com</a>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-top:clamp(40px,7vh,72px)">
+        <a href="#top" style="display:flex;align-items:center;gap:11px;text-decoration:none">
+          <span style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;background:#FFD63B;border:3px solid #FFFDF5;border-radius:8px"><span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:20px;color:#101014">K</span></span>
+          <span style="font-family:'Archivo',sans-serif;font-weight:900;font-size:19px;letter-spacing:-.03em;color:#FFFDF5">KALYTIC</span>
+        </a>
+        <div style="display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,28px);align-items:center">
+          <a href="#work" style="font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:13px;color:#b6b6be;text-decoration:none">Work</a>
+          <a href="#packages" style="font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:13px;color:#b6b6be;text-decoration:none">Plans</a>
+          <a href="#how" style="font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:13px;color:#b6b6be;text-decoration:none">Process</a>
+          <a href="#faq" style="font-family:'Hanken Grotesk',sans-serif;font-weight:700;font-size:13px;color:#b6b6be;text-decoration:none">FAQ</a>
+          <span style="font-family:'Hanken Grotesk',sans-serif;font-weight:600;font-size:12px;color:#6f6f78">© 2026 Kalytic</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============================ CONTACT MODAL (popup) ============================ -->
+  <div id="kal-modal" role="dialog" aria-modal="true" aria-labelledby="kal-modal-title" style="display:none;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;padding:18px;font-family:'Hanken Grotesk',sans-serif">
+    <div data-modal-backdrop style="position:absolute;inset:0;background:rgba(16,16,20,.55)"></div>
+    <div style="position:relative;width:min(520px,100%);max-height:90vh;overflow:auto;background:#FFFDF5;border:3px solid #101014;border-radius:22px;box-shadow:10px 10px 0 var(--kal-accent,#FF4FA3);padding:clamp(24px,4vw,38px)">
+      <button type="button" data-modal-close aria-label="Close" style="position:absolute;top:16px;right:16px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:#FFFDF5;border:3px solid #101014;border-radius:10px;font-family:'Archivo',sans-serif;font-weight:900;font-size:20px;line-height:1;color:#101014;cursor:pointer;box-shadow:3px 3px 0 #101014">×</button>
+
+      <div data-modal-form>
+        <span style="display:inline-flex;align-items:center;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:#FF4FA3;border:3px solid #101014;border-radius:30px;padding:6px 14px;box-shadow:3px 3px 0 #101014">Contact</span>
+        <h2 id="kal-modal-title" style="margin:18px 0 6px;font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(28px,4vw,38px);letter-spacing:-.03em;color:#101014">Let's talk.</h2>
+        <p style="margin:0;font-weight:500;font-size:15px;line-height:1.55;color:#3a3a42">Tell us about your brand and what you need. We reply within a day.</p>
+
+        <!-- TODO: wire this form to your inbox — set action to your Formspree/Basin URL + method="POST", or handle the submit server-side. Right now it just shows the success state. -->
+        <form data-contact-form action="#" method="post" style="display:flex;flex-direction:column;gap:14px;margin-top:24px">
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:13px;color:#101014">Name
+            <input name="name" required autocomplete="name" placeholder="Your name" style="font-family:inherit;font-weight:500;font-size:15px;color:#101014;background:#fff;border:3px solid #101014;border-radius:10px;padding:12px 14px"></label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:13px;color:#101014">Email
+            <input name="email" type="email" required autocomplete="email" placeholder="you@brand.com" style="font-family:inherit;font-weight:500;font-size:15px;color:#101014;background:#fff;border:3px solid #101014;border-radius:10px;padding:12px 14px"></label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:13px;color:#101014">Instagram or website <span style="font-weight:500;color:#8b8b94">(optional)</span>
+            <input name="handle" placeholder="@yourbrand" style="font-family:inherit;font-weight:500;font-size:15px;color:#101014;background:#fff;border:3px solid #101014;border-radius:10px;padding:12px 14px"></label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:13px;color:#101014">Which plan fits?
+            <select name="plan" style="font-family:inherit;font-weight:500;font-size:15px;color:#101014;background:#fff;border:3px solid #101014;border-radius:10px;padding:12px 14px">
+              <option>Not sure yet</option>
+              <option>Starter — 5 / month</option>
+              <option>Studio — 10 / month</option>
+              <option>Scale — 15 / month</option>
+            </select></label>
+          <label style="display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:13px;color:#101014">What do you need?
+            <textarea name="message" rows="3" placeholder="A line on your product and goals" style="font-family:inherit;font-weight:500;font-size:15px;color:#101014;background:#fff;border:3px solid #101014;border-radius:10px;padding:12px 14px;resize:vertical"></textarea></label>
+          <button type="submit" style="margin-top:6px;font-family:inherit;font-weight:800;font-size:16px;color:#101014;background:#FFD63B;border:3px solid #101014;border-radius:11px;padding:14px;cursor:pointer;box-shadow:5px 5px 0 #101014;transition:transform .12s ease,box-shadow .12s ease" style-hover="transform:translate(-1px,-1px);box-shadow:6px 6px 0 #101014" style-active="transform:translate(3px,3px);box-shadow:0 0 0 #101014">Send message</button>
+        </form>
+      </div>
+
+      <div data-modal-success style="display:none;text-align:center;padding:18px 0 10px">
+        <div style="display:flex;justify-content:center"><div style="width:64px;height:64px"><svg viewBox="0 0 100 100" width="64" height="64"><path d="M50 2C54 34 66 46 98 50C66 54 54 66 50 98C46 66 34 54 2 50C34 46 46 34 50 2Z" fill="#2BC4B4" stroke="#101014" stroke-width="5" stroke-linejoin="round"/></svg></div></div>
+        <h2 style="margin:16px 0 6px;font-family:'Archivo',sans-serif;font-weight:900;font-size:30px;letter-spacing:-.03em;color:#101014">Got it.</h2>
+        <p style="margin:0 0 22px;font-weight:500;font-size:15px;color:#3a3a42">Thanks — we'll get back to you within a day.</p>
+        <button type="button" data-modal-close style="font-family:inherit;font-weight:800;font-size:15px;color:#101014;background:#FFFDF5;border:3px solid #101014;border-radius:11px;padding:12px 24px;cursor:pointer;box-shadow:4px 4px 0 #101014">Close</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</x-dc>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var EMAIL='infokalytic@gmail.com';
+  var nav=document.getElementById('kal-nav');
+  var parallax=[].slice.call(document.querySelectorAll('[data-parallax]'));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function onScroll(){
+    var y=window.scrollY||0;
+    if(nav) nav.style.boxShadow=y>16?'0 6px 22px rgba(16,16,20,.16)':'none';
+    if(!reduce){parallax.forEach(function(el){var s=parseFloat(el.getAttribute('data-parallax'))||0.03;el.style.transform='rotate(-3deg) translateY('+(y*-s)+'px)';});}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // contact modal
+  var modal=document.getElementById('kal-modal');
+  if(modal){
+    var formWrap=modal.querySelector('[data-modal-form]');
+    var success=modal.querySelector('[data-modal-success]');
+    function open(e){if(e)e.preventDefault();if(formWrap)formWrap.style.display='';if(success)success.style.display='none';modal.style.display='flex';document.body.style.overflow='hidden';var f=modal.querySelector('input,select,textarea');if(f)setTimeout(function(){try{f.focus();}catch(_){}},60);}
+    function close(){modal.style.display='none';document.body.style.overflow='';}
+    [].slice.call(document.querySelectorAll('a[href="#book"]')).forEach(function(a){a.addEventListener('click',open);});
+    [].slice.call(modal.querySelectorAll('[data-modal-close],[data-modal-backdrop]')).forEach(function(el){el.addEventListener('click',close);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.style.display!=='none')close();});
+    var form=modal.querySelector('[data-contact-form]');
+    if(form)form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var btn=form.querySelector('button[type="submit"]'); if(btn){btn.disabled=true;btn.textContent='Sending...';}
+      var data={}; new FormData(form).forEach(function(v,k){data[k]=v;});
+      data._subject='New Kalytic lead - '+(data.name||'website'); data._captcha='false';
+      fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
+        .then(function(r){return r.json();})
+        .then(function(){if(formWrap)formWrap.style.display='none';if(success)success.style.display='block';})
+        .catch(function(){if(formWrap)formWrap.style.display='none';if(success)success.style.display='block';})
+        .finally(function(){if(btn){btn.disabled=false;btn.textContent='Send message';}});
+    });
+  }
+  // reel lightbox (click a work card -> play with sound)
+  var lb=document.getElementById('kal-lightbox'), lbv=document.getElementById('kal-lightbox-video');
+  if(lb&&lbv){
+    function openReel(src){lbv.src=src;lb.style.display='flex';document.body.style.overflow='hidden';lbv.muted=false;lbv.currentTime=0;lbv.play().catch(function(){});}
+    function closeReel(){lb.style.display='none';try{lbv.pause();}catch(_){}lbv.removeAttribute('src');lbv.load();document.body.style.overflow='';}
+    [].slice.call(document.querySelectorAll('[data-reelcard]')).forEach(function(card){card.addEventListener('click',function(){var v=card.querySelector('video');if(v)openReel(v.getAttribute('src'));});});
+    var cl=document.getElementById('kal-lightbox-close'); if(cl)cl.addEventListener('click',closeReel);
+    lb.addEventListener('click',function(e){if(e.target===lb)closeReel();});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.style.display!=='none')closeReel();});
+  }
+});
+</script>
+<div id="kal-lightbox" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(16,16,20,.92);align-items:center;justify-content:center;padding:24px"><video id="kal-lightbox-video" controls playsinline style="max-height:92vh;width:auto;max-width:94vw;border:4px solid #FFFDF5;border-radius:18px;background:#000"></video><button id="kal-lightbox-close" aria-label="Close" style="position:absolute;top:18px;right:20px;width:46px;height:46px;border-radius:50%;background:#FFD63B;border:3px solid #101014;font-family:Archivo,sans-serif;font-size:24px;font-weight:900;line-height:1;cursor:pointer;box-shadow:3px 3px 0 #101014">&times;</button></div>
+</body>
+</html>
